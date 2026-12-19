@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#6D5CE8"
+backgroundColor = "#F8F7FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#27243A"
+font = "sans serif"
+
+[client]
+showSidebarNavigation = false
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 10
+enableXsrfProtection = true
